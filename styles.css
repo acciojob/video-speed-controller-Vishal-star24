@@ -1,4 +1,31 @@
 /* Your CSS Code here. */
+.player__button, .toggle {
+	height: 40px;
+	width: 40px;
+	border-radius: 100%;
+	background-color: yellowgreen;
+}
+
+.player__button:hover, .toggle:hover {
+	cursor: pointer;
+	background-color: yellow; 
+}
+
+.progress {
+	border-radius: 10px;
+	width: 765px;
+	height: 8px;
+	border: 1px solid black;
+	background-color: lightgray;
+}
+
+.progress__filled {
+	border-radius: 10px;
+	height: 100%;
+	width: 0%;
+	background-color: white;
+}
+
 .speed-bar {
 	display: flex;
 	border: 1px solid black;
@@ -6,6 +33,12 @@
 	width: 50px;
 	align-items: center;
 	justify-content: center;
+	background-color: lightgray;
+	
+}
+
+.speed-bar:hover {
+	cursor: pointer;
 	background-color: lightgoldenrodyellow;
 }
 
@@ -13,3 +46,4 @@
 	height: 100px;
 	width: 50px;
 }
+
